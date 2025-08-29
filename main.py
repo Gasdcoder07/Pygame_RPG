@@ -12,6 +12,7 @@ class Game:
 
         self.character_spritesheet = Spritesheet('img/sprite-sheet.png')
         self.terrain_spritesheet = Spritesheet('img/terrain.png')
+        self.enemy_spritesheet = Spritesheet('img/enemie_spritesheet.png')
 
     def createTilemap(self):
         for i, row in enumerate(tilemap):
@@ -19,6 +20,8 @@ class Game:
                 Ground(self, j, i)
                 if column == "B":
                     Block(self, j, i)
+                if column == "E":
+                    Enemy(self, j, i)
                 if column == "P":
                     Player(self, j, i)
 
