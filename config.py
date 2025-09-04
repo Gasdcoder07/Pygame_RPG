@@ -14,6 +14,7 @@ ENEMY_SPEED = 2
 BLUE = (0,0,255)
 RED = (255,0,0)
 BLACK = (0,0,0)
+WHITE = (255, 255, 255)
 
 tilemap = [
     'BBBBBBBBBBBBBBBBBBBB',
@@ -22,10 +23,10 @@ tilemap = [
     'B..BBBBBBBBBBBBB...B',
     'B.........B..B.....B',
     'B.........B..B.....B',
-    'B.........B..BB....B',
+    'B.........P..BB....B',
     'B.........B........B',
     'B.........BBBBB....B',
-    'B...............P..B',
+    'B..................B',
     'B..................B',
     'B..BBBBBBBBBBBBB...B',
     'B...E..............B',
